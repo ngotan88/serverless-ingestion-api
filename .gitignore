@@ -1,0 +1,9 @@
+# Node / SAM build artifacts
+node_modules/
+.aws-sam/
+.env
+*.log
+
+# IDE settings
+.idea/
+.vscode/
